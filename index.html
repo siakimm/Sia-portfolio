@@ -4,13 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Sia Kim's collection of graphic design, photography, artwork, and interactive projects.">
-    <meta name="theme-color" content="#fcf8f8">
+    <meta name="theme-color" content="#09090b">
     <title>Portfolio — Sia Kim</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer>
     </script>
+    <script src="code%20projects/vendor/p5.min.js" defer></script>
+    <script src="intro-stars.js" defer></script>
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#main">
       Skip to content
     </a>
@@ -20,7 +22,7 @@
         <span>PORTFOLIO</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="index.html#work">
+        <a href="work.html">
           Work
         </a>
         <a href="info.html">
@@ -33,12 +35,13 @@
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="home-title">
-        <h1 id="home-title">Sia Kim</h1>
-        <p class="hero-line">
-          I’m passionate about design and the ways
-          <br>
-          images, ideas, and people connect
-        </p>
+        <div id="intro-canvas" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="hero-kicker">DESIGN, WITH A LITTLE CURIOSITY</p>
+          <h1 id="home-title">Sia Kim</h1>
+          <p class="hero-line">Images, ideas, and little experiments<br>that bring people together</p>
+        </div>
+        <div class="hero-bottom"><span>STAR FIELD</span><a class="scroll-cue" href="#work">Scroll down ↓</a><a href="projects/star-field.html">View the code project ↗</a></div>
       </section>
       <section class="work" id="work" aria-label="Portfolio work">
         <div class="work-grid">
@@ -49,21 +52,21 @@
                 <img class="" src="assets/facecards-triangle-circle-3.webp" alt="Triangular character playing card" width="1260" height="1764" loading="eager">
                 <img class="" src="assets/facecards-triangle-circle-6.webp" alt="Circular character playing card" width="1260" height="1764" loading="eager">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Playing cards</strong><small>Shape & character</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
           <article class="project" data-category="graphic">
             <a class="project-link" href="projects/sky-high-diner.html" aria-label="View Sky High Diner">
               <div class="cover cover-menu">
                 <img class="" src="assets/sky-high-menu-1.webp" alt="Sky High Diner illustrated menu" width="1800" height="1286" loading="eager">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Sky High Diner</strong><small>Menu design</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
-          <article class="project">
+          <article class="project" data-category="graphic">
             <a class="project-link" href="projects/graphics.html" aria-label="View Graphics">
               <div class="cover">
                 <img src="assets/edm-board.webp" alt="Graphics for NYU EDM, KSEA and Kappa Phi Lambda" width="1080" height="1350" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Graphics</strong><small>Posters & social</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
           
           
@@ -74,35 +77,35 @@
               <div class="cover cover-photo">
                 <img class="" src="assets/apc_0677.webp" alt="Looking down a bright stairwell" width="1800" height="1350" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Through my lens</strong><small>Photography</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
           <article class="project" data-category="art">
             <a class="project-link" href="projects/artwork.html" aria-label="View Drawings for fun">
               <div class="cover cover-art">
                 <img class="" src="assets/courtyard-study-1.webp" alt="Painted courtyard with blue tiled roofs" width="1190" height="1684" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Drawings for fun</strong><small>Personal work</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
-          <article class="project" data-category="interactive">
+          <article class="project" data-category="code">
             <a class="project-link" href="projects/rock-paper-scissors.html" aria-label="View Rock, paper, scissors">
               <div class="cover cover-game">
                 <img class="" src="assets/game-start.webp" alt="Rock paper scissors start screen" width="430" height="888" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Rock, paper, scissors</strong><small>Interface prototype</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
-          <article class="project">
+          <article class="project" data-category="code">
             <a class="project-link" href="projects/sound-sphere.html" aria-label="Play Sound sphere">
               <div class="cover">
                 <img src="assets/sound-sphere-preview.png" alt="Sound sphere interactive code project" width="1000" height="700" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Sound sphere</strong><small>Creative coding</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
-          <article class="project">
+          <article class="project" data-category="code">
             <a class="project-link" href="projects/star-field.html" aria-label="Play Star field">
               <div class="cover">
                 <img src="assets/star-field-preview.png" alt="Star field interactive code project" width="1000" height="700" loading="lazy">
               </div>
-            </a>
+            <div class="tile-label"><span><strong>Star field</strong><small>Creative coding</small></span><span aria-hidden="true">↗</span></div></a>
           </article>
         </div>
       </section>

@@ -33,5 +33,4 @@ Original assets folder size: [add size]
 Optimized assets folder size: [add size]
 
 ## Live Website
-
 https://siakimm.github.io/Sia-portfolio/index.html
